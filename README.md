@@ -1,2 +1,3 @@
 # Quantocoin
 Quantocoin
+QTC
